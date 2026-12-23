@@ -4,12 +4,6 @@ Welcome to **Power Gurus**, a **MERN-Stack E-commerce Application**! This projec
 
 It also aims to provide a comprehensive example of building a modern e-commerce platform, covering frontend user interface, backend server logic, database management, and integration with third-party libraries. Let's dive in!
 
-## Creator
-
-Power Gurus was created with â¤ï¸ by:
-
--
----
 Thank you for exploring **Power Gurus - a MERN Stack E-commerce Application**! If you have any questions or feedback, feel free to reach out or open an issue.
 
 **Happy coding! ðŸš€**
